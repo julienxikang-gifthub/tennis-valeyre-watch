@@ -2494,3 +2494,76 @@ polled_at,target_day,closed,valeyre_free_count,valeyre_free_slots
 2026-12-08T09:54:57,2026-12-23,True,0,
 2026-12-08T09:56:57,2026-12-23,True,0,
 2026-12-08T09:58:58,2026-12-23,True,0,
+2026-12-09T06:00:07,2026-12-21,error,,HTTP Error 404: Not Found
+2026-12-09T06:02:08,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:03:08,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:04:09,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:05:09,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:06:10,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:07:11,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:08:11,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:09:12,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:10:12,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:11:13,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:12:14,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:13:14,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:14:15,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:15:15,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:16:16,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:17:16,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:18:17,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:19:17,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:20:18,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:21:18,2026-12-21,error,,HTTP Error 404: Not Found
+2026-12-09T06:22:19,2026-12-21,error,,HTTP Error 404: Not Found
+2026-12-09T06:23:20,2026-12-21,error,,HTTP Error 404: Not Found
+2026-12-09T06:24:20,2026-12-21,error,,HTTP Error 404: Not Found
+2026-12-09T06:25:21,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:26:21,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:27:22,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:28:22,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:29:23,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:30:23,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:31:24,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:32:24,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:37:25,2026-12-21,error,,HTTP Error 404: Not Found
+2026-12-09T06:42:25,2026-12-21,error,,HTTP Error 404: Not Found
+2026-12-09T06:47:26,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:52:26,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T06:57:27,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T07:02:28,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T07:07:28,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T07:12:29,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T07:17:29,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T07:22:30,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T07:27:31,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T07:32:31,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T07:37:32,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T07:42:32,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T07:47:33,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T07:52:33,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T07:57:34,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T08:02:35,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T08:07:35,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T08:12:36,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T08:17:36,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T08:22:37,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T08:27:37,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T08:32:38,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T08:37:38,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T08:42:39,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T08:47:40,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T08:52:40,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T08:57:41,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T09:02:41,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T09:07:42,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T09:12:43,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T09:17:44,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T09:22:45,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T09:27:45,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T09:32:46,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T09:37:46,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T09:42:47,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T09:47:47,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T09:52:48,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
+2026-12-09T09:57:48,2026-12-21,False,12,08h-Court 1 09h-Court 1 10h-Court 1 11h-Court 1 12h-Court 1 13h-Court 1 14h-Court 1 15h-Court 1 16h-Court 1 17h-Court 1 18h-Court 1 21h-Court 1
