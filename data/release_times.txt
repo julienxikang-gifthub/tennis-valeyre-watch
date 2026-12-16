@@ -28,3 +28,4 @@ Mon 28/12: still closed at 10:00 on Sat 12/12 (watch started 05:50, days open up
 Mon 28/12: still closed at 10:00 on Sun 13/12 (watch started 05:50, days open up to Sun 27/12)
 Tue 29/12: still closed at 10:00 on Mon 14/12 (watch started 05:50, days open up to Mon 28/12)
 Wed 30/12: still closed at 10:00 on Tue 15/12 (watch started 05:50, days open up to Tue 29/12)
+Wed 30/12 first seen open at 06:00:01 on Wed 16/12 (already open at first poll), 14 free Valeyre court-hours (watch started 01:09, days open up to Tue 29/12)
