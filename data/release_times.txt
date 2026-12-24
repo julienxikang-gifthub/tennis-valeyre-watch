@@ -36,3 +36,4 @@ Mon 04/01: still closed at 10:00 on Sun 20/12 (watch started 05:50, days open up
 Tue 05/01: still closed at 10:00 on Mon 21/12 (watch started 05:50, days open up to Mon 04/01)
 Wed 06/01: still closed at 10:00 on Tue 22/12 (watch started 05:50, days open up to Tue 05/01)
 Thu 07/01: still closed at 10:00 on Wed 23/12 (watch started 05:50, days open up to Wed 06/01)
+Fri 08/01: still closed at 10:00 on Thu 24/12 (watch started 05:50, days open up to Thu 07/01)
